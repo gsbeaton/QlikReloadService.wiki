@@ -2,10 +2,11 @@ QlikReloadService runs as a service on your Windows server under the name **Qlik
 
 ## Steps to take if the service stops or is unresponsive
 
-1. Verify the service is running:
-2. Click on **Start** then type **Services**.  Press Return.
-2. Scroll through the list of running services.  You are looking for **Qlik Node Reload Service**.
-2. Highlight the service, then click on **Restart**.
+Verify the service is running:
+
+1. Click on **Start** then type **Services**.  Press Return.
+1. Scroll through the list of running services.  You are looking for **Qlik Node Reload Service**.
+1. Highlight the service, then click on **Restart**.
 
 ## Starting the service after a server restart
 If the server has been restarted, you may need to restart the QlikReloadService service.  Follow these instructions to get the service back up and running.
